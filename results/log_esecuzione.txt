@@ -1,0 +1,42 @@
+================ 1) fminsearch con tre parametri (R, L, C) ================
+
+Avvio 1 (exitflag = 1), E = 0.0219018
+                      R            L            C
+iniziali           0.15        0.008         0.12
+stimati          0.1032      0.01031       0.0974
+veri                0.1         0.01          0.1
+err. %             3.25         3.12         2.60
+prodotti stimati: L*C = 0.001004 (vero 0.001, err. 0.44 %), R*C = 0.01006 (vero 0.01, err. 0.56 %)
+
+Avvio 2 (exitflag = 1), E = 0.0219018
+                      R            L            C
+iniziali           0.07        0.014         0.06
+stimati          0.1046      0.01045      0.09613
+veri                0.1         0.01          0.1
+err. %             4.61         4.48         3.87
+prodotti stimati: L*C = 0.001004 (vero 0.001, err. 0.44 %), R*C = 0.01006 (vero 0.01, err. 0.56 %)
+
+Valori singolari della sensibilita' (3 parametri): [10.08 2.81 3.11e-06]
+rapporto sigma_max/sigma_min = 3.24e+06  -> problema mal posto
+
+================ 2) fminsearch con due parametri (LC, RC) ================
+exitflag = 1, 73 iterazioni, 151 valutazioni della funzione, E = 0.0219018
+                    L*C          R*C
+iniziali         0.0015        0.008
+stimati        0.001004      0.01006
+veri              0.001         0.01
+err. %             0.44         0.56
+Valori singolari della sensibilita' (2 parametri): [7.021 2.33]
+rapporto sigma_max/sigma_min = 3.01  -> problema ben posto
+pulsazione naturale = 31.55 rad/s (vera 31.62), smorzamento = 0.159 (vero 0.158)
+FINE_FMIN
+    0.0015    0.0010    0.0010
+    0.0080    0.0100    0.0101
+
+
+Gauss-Newton: 8 iterazioni, norm(h) finale = 5.43e-11, convergenza = 1
+           iniziale         vero      stimato  err. rel. %
+L*C          0.0015        0.001     0.001004         0.44
+R*C           0.008         0.01      0.01006         0.56
+cond(J'*J) = 904, valori singolari di J = [6963 231.6]
+FINE_GN

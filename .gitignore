@@ -1,0 +1,14 @@
+# MATLAB / Simulink
+*.asv
+*.autosave
+*.m~
+*.slxc
+*.slx.r*
+*.mex*
+slprj/
+figs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
